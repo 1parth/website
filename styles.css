@@ -1338,6 +1338,10 @@ footer {
         );
 }
 
+#education .cert-grid {
+    grid-template-columns: minmax(300px, 600px);
+    justify-content: center;
+}
 
 /* =====================================================================
    POLISH  -  nav, hero and About section
